@@ -17,6 +17,6 @@ loginBtn.onclick = () => {
 
     setTimeout(() => {
         successBox.style.display = "none";   // hide success
-        window.location.href = "index.html";
+        window.location.href = "index1.html";
     }, 1000);
 };
