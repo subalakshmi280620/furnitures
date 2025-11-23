@@ -1,0 +1,261 @@
+body {
+    margin: 0 auto;
+    background-color: rgb(245, 243, 243) !important;
+}
+
+.nav-link {
+    color: black !important;
+}
+
+.home {
+    color: #FE7C09 !important;
+    text-decoration: underline !important;
+    animation: changes 2s infinite linear;
+}
+
+@keyframes changes {
+    0% {
+        color: #FFDD55 !important;
+    }
+
+    100% {
+        color: #FE7C09 !important;
+    }
+}
+
+.auto-typing-text {
+    color: black;
+    animation: color-change 2s infinite linear;
+}
+
+@keyframes color-change {
+    0% {
+        color: black;
+    }
+
+    100% {
+        color: #FFDD55;
+    }
+}
+
+.modern {
+    color: #FE7C09;
+    letter-spacing: 4px;
+}
+
+.animated-text {
+    color: #FE7C09;
+    animation: change 2s infinite linear;
+}
+
+@keyframes change {
+    0% {
+        color: #FFDD55;
+    }
+
+    100% {
+        color: #FE7C09;
+    }
+}
+
+.btn {
+    background: linear-gradient(to right, #FFDD55, #FE7C09);
+}
+
+.btn:hover {
+    background: linear-gradient(to left, #FFDD55, #FE7C09);
+}
+
+.plus {
+    background-color: #FFDD55;
+    animation: background-change 2s infinite linear;
+}
+
+@keyframes background-change {
+    0% {
+        background: linear-gradient(to top, #FE7C09, #FFDD55);
+    }
+
+    100% {
+        background: linear-gradient((to bottom, #FFDD55, #FE7C09));
+    }
+}
+
+.product {
+    color: rgb(78, 47, 25);
+}
+
+.latest {
+    background: linear-gradient(to bottom, #FFDD55, #FE7C09);
+}
+
+.rupee {
+    color: #FFDD55 !important;
+}
+
+.product-card {
+    width: 350px;
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: opacity 0.3s ease;
+}
+
+.shop-btn {
+    background: orange;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#pImage:hover {
+    transform: scale(1.1);
+}
+
+#pImages:hover {
+    transform: scale(1.1);
+}
+
+#pimage:hover {
+    transform: scale(1.1);
+}
+
+.slider-container {
+    width: 400px;
+    height: 250px;
+    overflow: hidden;
+    margin: 40px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.slider {
+    display: flex;
+    transition: transform 0.6s ease-in-out;
+}
+
+.slider img {
+    width: 400px;
+    height: 250px;
+    object-fit: cover;
+}
+
+.accordion-body {
+    color: #FE7C09
+}
+
+.accordion {
+    border: 1px solid #FE7C09;
+}
+
+.chat {
+    background: transparent;
+}
+
+.footer {
+    background: linear-gradient(to right, #FFDD55, #FE7C09);
+}
+
+.icon {
+    animation: color-changes 3s infinite alternate;
+}
+
+@keyframes color-changes {
+    0% {
+        color: white;
+    }
+
+    100% {
+        color: #FFDD55;
+    }
+}
+
+#registerBtn {
+    padding: 10px 25px;
+    background: linear-gradient(to right, #ff9800, #ff5722);
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* POPUP LOGIN */
+#loginPopup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-box {
+    width: 350px;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+input {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+#loginBtn {
+    width: 95%;
+    padding: 12px;
+    background: linear-gradient(to right, #ff9800, #ff5722);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+/* SUCCESS MESSAGE */
+#successBox {
+    display: none;
+    position: fixed;
+    top: 30%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #fff;
+    padding: 20px 40px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    font-size: 20px;
+    color: green;
+}
+
+/* HOME SECTION */
+#home {
+    padding: 80px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #ff9800;
+    display: none;
+}
+
+.furniture {
+    background: linear-gradient(to right, #ff9800, #ff5722) !important;
+}
